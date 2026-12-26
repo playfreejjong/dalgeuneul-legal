@@ -10,24 +10,25 @@
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);background:var(--night) url(img/board.webp) center top/cover fixed;font:400 17px/1.5 "Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
 main{max-width:640px;margin:0 auto;padding:28px 18px 56px}
 header{display:flex;justify-content:space-between;align-items:center;color:var(--gold);font-size:15px}
-button{font:inherit;cursor:pointer}header button{background:none;border:0;color:var(--gold);padding:10px 4px;text-decoration:underline;text-underline-offset:4px}
+button{font:inherit;cursor:pointer}header button{background:none;border:0;color:var(--gold);padding:12px 10px;text-decoration:underline;text-underline-offset:4px}
 h1,h2{font-family:"Nanum Myeongjo","Noto Serif KR",Batang,Georgia,serif;font-weight:700;text-wrap:balance;margin:0}
 h1{font-size:34px;line-height:1.25;margin-top:18px}h2{font-size:25px;line-height:1.35;margin:28px 0 14px}
-.clues{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;padding:0;list-style:none}
-.clues li{background:linear-gradient(#fefefd,#e9edf4);color:var(--ink);border-radius:12px;padding:12px 10px 14px;text-align:center;font-size:15px;line-height:1.4;border:1px solid #bfc7d6;transition:box-shadow .25s,background .25s}
+.clues{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px;padding:0;list-style:none}
+.clues li{background:linear-gradient(#fefefd,#e9edf4);color:var(--ink);border-radius:12px;padding:20px 16px 22px;text-align:center;font-size:15px;line-height:1.4;border:1px solid #bfc7d6;transition:box-shadow .25s,background .25s}
 .clues img{width:76%;aspect-ratio:1;object-fit:contain;display:block;margin:0 auto 8px}
 .clues li.lit{background:linear-gradient(#fbf4e0,#f0dfb4);box-shadow:0 0 0 2px var(--gold),0 0 26px #d9be8588}
-@media(max-width:460px){.clues{grid-template-columns:1fr}.clues li{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:12px;text-align:left;font-size:16px;padding:8px 14px 8px 8px}.clues img{width:76px;margin:0}}
-.options{display:grid;gap:10px}.options button{min-height:56px;padding:10px 18px;border-radius:14px;color:#fff;background:linear-gradient(#37548f,#1c2d5c);border:1px solid var(--gold);font-weight:600}
+@media(max-width:560px){.clues{grid-template-columns:1fr}.clues li{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:18px;text-align:left;font-size:16px;padding:16px 18px}.clues img{width:76px;margin:0}}
+.options{display:grid;gap:16px}.options button{min-height:62px;padding:16px 24px;border-radius:14px;color:#fff;background:linear-gradient(#37548f,#1c2d5c);border:1px solid var(--gold);font-weight:600}
 .options button:hover:not(:disabled){background:linear-gradient(#41629f,#24386d)}.options button:disabled{opacity:.4;text-decoration:line-through;cursor:default}
 button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 #say{min-height:28px;margin:16px 0 0;color:#ffe9b8}
-.done{margin-top:26px;display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:end;background:linear-gradient(#fefefd,#e9edf4);color:var(--ink);border-radius:16px;padding:18px 18px 18px 0;overflow:hidden}
-.done img{width:120px;margin-bottom:-18px}.done strong{display:block;font:700 23px/1.3 "Nanum Myeongjo","Noto Serif KR",Batang,Georgia,serif;margin-bottom:6px}
+.done{margin-top:26px;display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:end;background:linear-gradient(#fefefd,#e9edf4);color:var(--ink);border-radius:16px;padding:24px;overflow:hidden}
+.done img{width:100%;margin:auto}.done strong{display:block;font:700 23px/1.3 "Nanum Myeongjo","Noto Serif KR",Batang,Georgia,serif;margin-bottom:6px}
 .moons{font-size:26px;letter-spacing:6px;margin:22px 0 0;text-align:center}
-.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.act>*{flex:1 1 200px;min-height:58px;display:grid;place-items:center;border-radius:14px;font-weight:700;text-decoration:none;padding:8px 16px}
+.act{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px}.act>*{flex:1 1 200px;min-height:58px;display:grid;place-items:center;border-radius:14px;font-weight:700;text-decoration:none;padding:16px 22px}
 .act a{background:linear-gradient(#1c9378,#0c6153);color:#fff;border:1px solid var(--gold)}.act button{background:#fcfcfb;color:var(--ink);border:1px solid #b9c1d1}
 .small{color:#aab6d6;font-size:14px;margin-top:22px}[hidden]{display:none!important}
+@media(max-width:460px){.done{grid-template-columns:1fr;text-align:center;padding:22px}.done img{max-width:110px}.clues li{grid-template-columns:62px 1fr}.clues img{width:62px}}
 </style></head><body><main>
 <header><span id="date"></span><button id="lang" type="button"></button></header>
 <h1 id="name"></h1><ul class="clues" id="clues"></ul><h2 id="q"></h2><div class="options" id="options"></div><p id="say" role="status"></p>
